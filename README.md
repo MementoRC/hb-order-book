@@ -59,7 +59,9 @@ private and may change without notice.
 Versioning follows SemVer. While on `0.x`, a breaking change to the public API bumps the minor
 version and is listed in `CHANGELOG.md`; a behaviour change relative to hummingbot core is
 also recorded in docs/divergences.md with a `@pytest.mark.divergence` test. Releases are
-signed `vX.Y.Z` tags on `development`; consumers pin a tag, never a branch head.
+signed `vX.Y.Z` tags; release-please keeps a release PR open on `development`, and the tag
+plus GitHub release are created when `development` is promoted to `main`. Consumers pin a
+tag, never a branch head.
 
 Out of scope: `order_book_tracker`, `order_book_tracker_entry`,
 `order_book_tracker_data_source` and the API data sources stay in hummingbot core and use
